@@ -8,7 +8,7 @@ public enum Orientacion {
     SUR ("Sur"),
     Suroeste ("Suroeste"),
     OESTE ("Oeste"),
-    Noroes ("Noroeste"),
+    Noroes ("Noroeste");
 
     private final String nombre;
 
@@ -20,6 +20,6 @@ public enum Orientacion {
     public String toString() {
 
 
-        return nombre:
+        return nombre;
     }
 }
